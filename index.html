@@ -13,8 +13,8 @@
   // Tema antes de pintar: evita parpadeo
   (function(){try{var t=localStorage.getItem('nodra-theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){}})();
 </script>
-  <script type="module" crossorigin src="./assets/index-BAtL_dJk.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-D3lMr6JS.css">
+  <script type="module" crossorigin src="./assets/index-DKj-GlGR.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-NfjDKtgv.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -39,19 +39,18 @@
   <nav class="nav-links" aria-label="Principal">
     <a href="#equipo">Equipo</a><a href="#proceso">Proceso</a><a href="#proyectos">Proyectos</a><a href="#planes">Planes</a>
   </nav>
-  <button class="theme-btn" id="themeBtn" type="button" aria-label="Cambiar a modo claro">
+  <a href="#contacto" class="btn btn-lime nav-cta">Cotiza tu web</a>
+</header>
+<button class="theme-btn" id="themeBtn" type="button" aria-label="Cambiar a modo claro">
     <svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
     <svg class="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
   </button>
-  <a href="#contacto" class="btn btn-lime nav-cta">Cotiza tu web</a>
-</header>
 
 <main id="inicio">
 
 <!-- 01 HERO -->
-<section class="hero sec-dark" data-net="hero">
+<section class="hero sec-dark">
   <div class="fog f1"></div><div class="fog f2"></div>
-  <svg class="net" aria-hidden="true"></svg>
   <div class="wrap hero-grid">
     <div class="hero-text">
       <h1 class="h-xl split" data-split>Tu web lista <br>para <em class="hl">vender</em> <br>en internet.</h1>
@@ -64,11 +63,13 @@
 
     <div class="hero-stage">
      <div class="hero-scale">
+      <div class="card-shadow"></div>
       <svg class="hero-links" viewBox="0 0 620 640" aria-hidden="true">
-        <path d="M70 92 C150 92 150 190 200 190"/>
-        <path d="M560 70 C470 70 470 180 420 180"/>
-        <path d="M60 560 C150 560 150 460 200 460"/>
-        <path d="M570 590 C480 590 480 470 420 470"/>
+        <path d="M56 100 C56 160 58 190 80 190"/>
+        <path d="M554 70 C554 140 562 180 540 180"/>
+        <path d="M56 560 C56 500 58 460 80 460"/>
+        <path d="M552 590 C552 520 562 470 540 470"/>
+        <circle cx="80" cy="190" r="5" class="l"/><circle cx="540" cy="180" r="5" class="b"/><circle cx="80" cy="460" r="5" class="l"/><circle cx="540" cy="470" r="5" class="b"/>
       </svg>
       <span class="chip c1"><b class="dot l"></b>Diseño</span>
       <span class="chip c2"><b class="dot b"></b>Código</span>
@@ -76,6 +77,7 @@
       <span class="chip c4"><b class="dot b"></b>Soporte</span>
 
       <div class="hero-card" id="heroCard">
+        <span class="glare"></span>
         <!-- Slide 1 -->
         <div class="slide is-on" data-slide="0">
           <div class="tabs-demo">
@@ -136,8 +138,7 @@
 </section>
 
 <!-- 03 CÓMO TRABAJAMOS -->
-<section class="process sec-dark" id="proceso" data-net="process">
-  <svg class="net" aria-hidden="true"></svg>
+<section class="process sec-dark" id="proceso">
   <div class="process-pin">
     <div class="wrap process-grid">
       <div class="words">
@@ -169,9 +170,8 @@
 </section>
 
 <!-- 04 DESARROLLO -->
-<section class="dev sec-dark" data-net="dev">
+<section class="dev sec-dark">
   <div class="fog f3"></div>
-  <svg class="net" aria-hidden="true"></svg>
   <div class="wrap dev-grid">
     <div>
       <h2 class="h-lg split" data-split>Tu web rápida, <br>segura y fácil <br>de encontrar.</h2>
@@ -209,7 +209,6 @@
 
 <!-- 06 PLANES -->
 <section class="plans sec-light" id="planes">
-  <svg class="net" aria-hidden="true" data-net="plans"></svg>
   <div class="wrap">
     <div class="plans-head">
       <div>
@@ -242,17 +241,11 @@
       <path d="M90 100 L280 40 L380 36 L540 90 L760 92 L1000 34 L1230 26"/>
       <circle cx="90" cy="100" r="5" class="g"/><circle cx="280" cy="40" r="6" class="l"/><circle cx="380" cy="36" r="6" class="l"/><circle cx="540" cy="90" r="5" class="g"/><circle cx="760" cy="92" r="6" class="b"/><circle cx="1000" cy="34" r="5" class="g"/><circle cx="1230" cy="26" r="5" class="g"/>
     </svg>
-    <div class="eq-shots">
-      <img src="./img/cereixa.webp" alt="" loading="lazy" decoding="async" width="1389" height="868">
-      <img src="./img/hegel.webp" alt="" loading="lazy" decoding="async" width="700" height="430">
-      <img src="./img/petfecto.webp" alt="" loading="lazy" decoding="async" width="700" height="430">
-    </div>
   </div>
 </section>
 
 <!-- 08 CONTACTO -->
 <section class="contact" id="contacto">
-  <svg class="net" aria-hidden="true" data-net="contact"></svg>
   <div class="wrap contact-grid">
     <div>
       <h2 class="h-lg split" data-split>¿Creamos algo <br>juntos?</h2>
@@ -261,10 +254,9 @@
         <label class="field full"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg><input id="f-name" name="nombre" placeholder="Nombre y apellidos" autocomplete="name" required></label>
         <label class="field"><svg viewBox="0 0 24 24"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/></svg><input id="f-wa" name="whatsapp" placeholder="WhatsApp" inputmode="tel" autocomplete="tel" required></label>
         <label class="field"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><input id="f-mail" name="email" type="email" placeholder="Email" autocomplete="email"></label>
-        <label class="field sel"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg><span class="sel-wrap"><small>Tipo de web</small><select id="f-type" name="tipo">
-          <option value="landing">Landing page</option><option value="corporativa">Web corporativa</option><option value="tienda">Tienda online</option><option value="medida">Web a medida</option></select></span></label>
-        <label class="field sel"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><span class="sel-wrap"><small>Plan</small><select id="f-plan" name="plan"></select></span></label>
-        <label class="field full area"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><textarea id="f-msg" name="mensaje" rows="3" placeholder="Cuéntanos tu proyecto"></textarea></label>
+        <div class="field sel dd" id="dd-type" data-name="tipo"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M9 9v11"/></svg><button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" id="f-type"><small>Tipo de web</small><span class="dd-val"></span></button><svg class="dd-caret" viewBox="0 0 12 8"><path d="M1 1l5 5 5-5"/></svg><ul class="dd-list" role="listbox" tabindex="-1"></ul></div>
+        <div class="field sel dd" id="dd-plan" data-name="plan"><svg viewBox="0 0 24 24"><path d="M12 3l9 5-9 5-9-5z"/><path d="M3 13l9 5 9-5"/></svg><button type="button" class="dd-btn" aria-haspopup="listbox" aria-expanded="false" id="f-plan"><small>Plan</small><span class="dd-val"></span></button><svg class="dd-caret" viewBox="0 0 12 8"><path d="M1 1l5 5 5-5"/></svg><ul class="dd-list" role="listbox" tabindex="-1"></ul></div>
+        <label class="field full area"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H8l-4 4z"/><path d="M8 9h8M8 12h5"/></svg><textarea id="f-msg" name="mensaje" rows="2" placeholder="Cuéntanos tu proyecto"></textarea></label>
         <button class="btn btn-lime btn-block full" type="submit">Enviar mi idea <span aria-hidden="true">→</span></button>
         <p class="form-msg full" id="formMsg" role="status"></p>
       </form>
@@ -293,7 +285,6 @@
 </main>
 
 <footer class="footer">
-  <svg class="net" aria-hidden="true" data-net="footer"></svg>
   <div class="wrap foot-row">
     <a href="#inicio" class="nav-logo" aria-label="Nodra Studio"><span class="logo-word">nodra<i>.</i></span><span class="logo-studio">STUDIO</span></a>
     <p class="foot-info"><a href="mailto:nodrastudio2026@gmail.com">nodrastudio2026@gmail.com</a><span>·</span><a href="https://wa.me/51942276671" target="_blank" rel="noopener">+51 942 276 671</a><span>·</span>Lima, Perú</p>
@@ -302,7 +293,7 @@
 </footer>
 
 <a class="wa-float" href="https://wa.me/51942276671?text=Hola%20Nodra%2C%20quiero%20cotizar%20mi%20web" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
-  <svg viewBox="0 0 32 32"><path d="M16 3a13 13 0 0 0-11.2 19.6L3 29l6.6-1.7A13 13 0 1 0 16 3zm0 23.6c-2 0-4-.6-5.7-1.6l-.4-.2-3.9 1 1-3.8-.3-.4A10.6 10.6 0 1 1 16 26.6zm5.8-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.7 8.7 0 0 1-4.3-3.8c-.3-.6.3-.5.9-1.7.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.6 3.6 0 0 0-1.1 2.7 6.3 6.3 0 0 0 1.3 3.3 14.4 14.4 0 0 0 5.5 4.9c2 .9 2.8 1 3.9.8a3.3 3.3 0 0 0 2.1-1.5 2.6 2.6 0 0 0 .2-1.5c-.1-.1-.3-.2-.7-.4z"/></svg>
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
 </a>
 
 </body>
