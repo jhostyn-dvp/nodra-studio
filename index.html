@@ -30,8 +30,8 @@
   // Tema antes de pintar: evita parpadeo
   (function(){try{var t=localStorage.getItem('nodra-theme');if(!t)t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';document.documentElement.dataset.theme=t}catch(e){}})();
 </script>
-  <script type="module" crossorigin src="./assets/index-3KFtSYBh.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-Bw0IkFhP.css">
+  <script type="module" crossorigin src="./assets/index-CEzNaXBN.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-B00iDyMX.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -337,6 +337,36 @@
   </div>
 </footer>
 
+<button type="button" class="ia-btn" id="iaBtn" aria-haspopup="dialog" aria-label="Prueba la IA en tu negocio"><i aria-hidden="true"></i><span><s>Prueba la </s>IA<em> en tu negocio</em></span></button>
+<dialog class="ia" id="ia" aria-label="Tu negocio atendiendo solo" data-paso="cuenta" data-ver="ficha" tabindex="-1">
+  <header class="ia-top"><span class="logo-word">nodra<i>.</i></span><button type="button" class="ia-otra" id="iaOtra">Probar otro negocio</button><button type="button" class="ia-x" id="iaX" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></header>
+  <section class="ia-cuenta">
+    <h2>Mira a tu negocio <span class="hl">atender solo.</span></h2>
+    <p>Cuéntanos qué vendes, tus precios y tu horario. Una inteligencia artificial te mostrará un ejemplo de cómo respondería a tus clientes.</p>
+    <div class="ia-caja"><textarea id="iaTxt" maxlength="150" rows="3" enterkeyhint="go" aria-describedby="iaLetras" aria-label="Cuenta tu negocio" placeholder="Tengo una barbería en Surco, el corte cuesta S/ 35, atiendo de martes a domingo…"></textarea>
+      <small class="ia-letras" id="iaLetras"></small>
+      <div><span class="ia-ej" id="iaEj"><small>Usa un ejemplo</small></span><button type="button" class="btn btn-lime" id="iaGo" disabled><span>Ver mi ejemplo</span></button></div></div>
+    <p class="ia-error" id="iaError" role="alert"></p>
+  </section>
+  <section class="ia-aprende" aria-live="polite"><h2>La IA está preparando tu ejemplo</h2><ol><li>Precios</li><li>Horario</li><li>Conversación</li></ol></section>
+  <section class="ia-prueba">
+    <div class="ia-ficha"><h2 id="iaNombre"></h2><p id="iaRubro"></p>
+      <h3>Datos de ejemplo</h3><ul id="iaServ"></ul>
+      <p class="ia-hora"><span>Horario</span><b id="iaHora"></b></p>
+      <p class="ia-pista" id="iaPista">Lo que no contaste lo completó el ejemplo.</p>
+      <button type="button" class="btn btn-lime ia-solo-cel" id="iaEscribir"><span>Ver cómo atiende</span></button></div>
+    <div class="ia-cel"><header><span class="ia-ini" id="iaInicial"></span><div><b id="iaCelNom"></b><small>Asistente con IA</small></div><button type="button" class="ia-solo-cel" id="iaVerFicha">Datos</button></header>
+      <div class="ia-log" id="iaLog" role="log"></div>
+      <div class="ia-chips" id="iaChips"></div>
+      <form id="iaForm"><input id="iaIn" aria-label="Tu mensaje como cliente" readonly placeholder="Mensaje de tu cliente"><button type="submit" aria-label="Enviar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button></form>
+      <div class="ia-fin"><b>Fin del ejemplo</b><button type="button" id="iaRepite">Ver otro ejemplo</button></div></div>
+    <div class="ia-dentro">
+      <ol class="ia-nodos" id="iaNodos"><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 19z"/></svg></i><p><b>Llega</b><span>el mensaje</span></p></li><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h9M17 7h3M4 12h3M11 12h9M4 17h9M17 17h3"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="12" r="2"/><circle cx="15" cy="17" r="2"/></svg></i><p><b>Entiende</b><span>lo que pide</span></p></li><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 3L10 14M21 3l-7 18-4-7-7-4z"/></svg></i><p><b>Responde</b><span>al cliente</span></p></li><li><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 21h4"/></svg></i><p><b>Te avisa</b><span>a tu celular</span></p></li></ol>
+            <h3>Lo que te llega a ti</h3><p class="ia-vacio" id="iaVacio">Al terminar la conversación, el aviso te llega aquí.</p><ul class="ia-avisos" id="iaAvisos"></ul></div>
+    <div class="ia-toast" id="iaToast" aria-hidden="true"></div>
+    <footer class="ia-pie"><p>Es un ejemplo de lo que podría hacer tu web. Nada se agenda ni se cobra.</p><button type="button" class="btn btn-lime ia-quiero"><span>Quiero esto en mi negocio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></footer>
+  </section>
+</dialog>
 <a class="wa-float" href="https://wa.me/51942276671?text=Hola%20Nodra%2C%20quiero%20cotizar%20mi%20web" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
   <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
 </a>
